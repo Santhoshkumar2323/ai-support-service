@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Support Resolution Service</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap header"><div><p class="eyebrow">AI ENGINEERING · LOCAL DEMO</p><h1>Support Resolution Service</h1><p>Native tool-calling agent · PostgreSQL · Hybrid RAG · Human authorization</p></div><span id="health" class="status">Checking service…</span></div></header>
+  <nav class="wrap" aria-label="Dashboard"><button data-tab="live" class="active">01 Live Agent Resolution</button><button data-tab="approvals">02 Approval Management</button><button data-tab="benchmarks">03 Engineering Benchmarks</button></nav>
+  <main class="wrap">
+    <p id="notice" role="status" hidden></p>
+    <section id="live" class="tab">
+      <div class="heading"><div><h2>Live Agent Resolution Console</h2><p>Investigate real seeded demonstration records. Inspect the agent's observable tool calls, policy evidence and SQL.</p></div><a href="/docs" target="_blank" rel="noopener">API documentation ↗</a></div>
+      <div id="dataset" class="cards"></div>
+      <details class="panel"><summary>Agent tool registry <span id="tool-count"></span></summary><div id="registry" class="tool-grid"></div></details>
+      <div class="panel"><h3>Customer session</h3><div class="controls"><label>Customer<select id="customer"></select></label><button id="new-session">New session</button><label>Resume session ID<input id="resume-id" placeholder="Existing session UUID"></label><button id="resume">Resume</button></div><p id="session-label" class="muted"></p><details><summary>Dataset explorer — orders, payments and policy rules</summary><div id="explorer"></div></details></div>
+      <div class="panel"><h3>Complaint investigation</h3><label>Example complaint<select id="preset"></select></label><label>Complaint<textarea id="complaint" rows="3" maxlength="4000" placeholder="Describe the issue"></textarea></label><div class="controls"><button id="submit" class="primary">Execute investigation</button><label>Previous tickets<select id="tickets"></select></label><button id="replay">Inspect selected ticket</button></div></div>
+      <div id="live-metrics" class="cards"></div>
+      <div class="split"><div class="panel"><h3>Execution trace</h3><p id="stream-state" class="muted">Select a complaint to begin.</p><div id="timeline"></div></div><div class="panel inspector"><h3>Raw execution inspector</h3><p id="inspection-title" class="muted">Select an execution event.</p><div id="inspect-tabs" class="seg"><button data-inspect="arguments">Arguments</button><button data-inspect="result" class="active">Result</button><button data-inspect="sql_trace">SQL</button><button data-inspect="metrics">Metrics</button><button data-inspect="raw">Raw event</button></div><pre id="inspection">No event selected.</pre><div id="evidence"></div></div></div>
+      <div id="resolution" class="panel"><h3>Resolution</h3><p class="muted">No investigation selected.</p></div>
+    </section>
+    <section id="approvals" class="tab" hidden>
+      <div class="heading"><div><h2>Human Approval &amp; Action Management</h2><p>All eligible refund and return proposals require human authorization. Decisions are simulated and scoped to the selected session.</p></div><button id="refresh-actions">Refresh queue</button></div>
+      <p id="approval-session" class="muted"></p><div id="action-metrics" class="cards"></div>
+      <div class="panel"><div class="controls"><label>Filter status<select id="action-filter"><option value="all">All actions</option><option value="pending">Pending</option><option value="approved">Approved</option><option value="rejected">Rejected</option></select></label></div><div id="actions"></div></div>
+    </section>
+    <section id="benchmarks" class="tab" hidden>
+      <div class="heading"><div><h2>Engineering Benchmarks &amp; Telemetry</h2><p>Recorded experiments, implementation corrections and current trade-offs. No hardcoded measurement values.</p></div><button id="refresh-benchmarks">Refresh archive</button></div>
+      <div id="bench-overview" class="cards"></div><div id="bench-content"></div>
+    </section>
+  </main>
+  <footer class="wrap">Local demonstration only · No actual refunds or returns · Technical traces are sanitized</footer>
+</body></html>

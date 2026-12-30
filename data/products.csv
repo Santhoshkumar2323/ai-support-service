@@ -1,0 +1,101 @@
+product_id,name,price_paise,return_window_days
+PR-001,Headphones 1,249900,7
+PR-002,Keyboard 1,89900,14
+PR-003,Software license 1,499900,0
+PR-004,Monitor 1,1299900,7
+PR-005,Office chair 1,849900,30
+PR-006,Mouse 1,59900,14
+PR-007,Webcam 1,199900,7
+PR-008,Router 1,299900,7
+PR-009,Speaker 1,349900,7
+PR-010,Desk lamp 1,119900,30
+PR-011,Headphones 2,259900,7
+PR-012,Keyboard 2,99900,14
+PR-013,Software license 2,509900,0
+PR-014,Monitor 2,1309900,7
+PR-015,Office chair 2,859900,30
+PR-016,Mouse 2,69900,14
+PR-017,Webcam 2,209900,7
+PR-018,Router 2,309900,7
+PR-019,Speaker 2,359900,7
+PR-020,Desk lamp 2,129900,30
+PR-021,Headphones 3,269900,7
+PR-022,Keyboard 3,109900,14
+PR-023,Software license 3,519900,0
+PR-024,Monitor 3,1319900,7
+PR-025,Office chair 3,869900,30
+PR-026,Mouse 3,79900,14
+PR-027,Webcam 3,219900,7
+PR-028,Router 3,319900,7
+PR-029,Speaker 3,369900,7
+PR-030,Desk lamp 3,139900,30
+PR-031,Headphones 4,279900,7
+PR-032,Keyboard 4,119900,14
+PR-033,Software license 4,529900,0
+PR-034,Monitor 4,1329900,7
+PR-035,Office chair 4,879900,30
+PR-036,Mouse 4,89900,14
+PR-037,Webcam 4,229900,7
+PR-038,Router 4,329900,7
+PR-039,Speaker 4,379900,7
+PR-040,Desk lamp 4,149900,30
+PR-041,Headphones 5,289900,7
+PR-042,Keyboard 5,129900,14
+PR-043,Software license 5,539900,0
+PR-044,Monitor 5,1339900,7
+PR-045,Office chair 5,889900,30
+PR-046,Mouse 5,99900,14
+PR-047,Webcam 5,239900,7
+PR-048,Router 5,339900,7
+PR-049,Speaker 5,389900,7
+PR-050,Desk lamp 5,159900,30
+PR-051,Headphones 6,299900,7
+PR-052,Keyboard 6,139900,14
+PR-053,Software license 6,549900,0
+PR-054,Monitor 6,1349900,7
+PR-055,Office chair 6,899900,30
+PR-056,Mouse 6,109900,14
+PR-057,Webcam 6,249900,7
+PR-058,Router 6,349900,7
+PR-059,Speaker 6,399900,7
+PR-060,Desk lamp 6,169900,30
+PR-061,Headphones 7,309900,7
+PR-062,Keyboard 7,149900,14
+PR-063,Software license 7,559900,0
+PR-064,Monitor 7,1359900,7
+PR-065,Office chair 7,909900,30
+PR-066,Mouse 7,119900,14
+PR-067,Webcam 7,259900,7
+PR-068,Router 7,359900,7
+PR-069,Speaker 7,409900,7
+PR-070,Desk lamp 7,179900,30
+PR-071,Headphones 8,319900,7
+PR-072,Keyboard 8,159900,14
+PR-073,Software license 8,569900,0
+PR-074,Monitor 8,1369900,7
+PR-075,Office chair 8,919900,30
+PR-076,Mouse 8,129900,14
+PR-077,Webcam 8,269900,7
+PR-078,Router 8,369900,7
+PR-079,Speaker 8,419900,7
+PR-080,Desk lamp 8,189900,30
+PR-081,Headphones 9,329900,7
+PR-082,Keyboard 9,169900,14
+PR-083,Software license 9,579900,0
+PR-084,Monitor 9,1379900,7
+PR-085,Office chair 9,929900,30
+PR-086,Mouse 9,139900,14
+PR-087,Webcam 9,279900,7
+PR-088,Router 9,379900,7
+PR-089,Speaker 9,429900,7
+PR-090,Desk lamp 9,199900,30
+PR-091,Headphones 10,339900,7
+PR-092,Keyboard 10,179900,14
+PR-093,Software license 10,589900,0
+PR-094,Monitor 10,1389900,7
+PR-095,Office chair 10,939900,30
+PR-096,Mouse 10,149900,14
+PR-097,Webcam 10,289900,7
+PR-098,Router 10,389900,7
+PR-099,Speaker 10,439900,7
+PR-100,Desk lamp 10,209900,30
